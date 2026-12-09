@@ -275,6 +275,20 @@ function setupBuy(p) {
     gsap.fromTo(add, { scale: 0.94 }, { scale: 1, duration: 0.6, ease: 'elastic.out(1,0.4)' });
   });
   paint();
+  // Barra fixa de compra no celular (public/ux/sticky-buy.js): reaproveita os botoes acima
+  if (window.StickyBuy) {
+    window.StickyBuy.attach({
+      anchor: $('.buy-row', root) || add,
+      add,
+      dec: $('.qty [data-q="-1"]', root),
+      inc: $('.qty [data-q="1"]', root),
+      qty: () => input.value,
+      price: PRECO ? () => $('[data-price]', root)?.textContent : null,
+      title: () => p.titulo,
+      watch: root,
+      dark: true,
+    });
+  }
 }
 
 function renderDetail(p) {
@@ -312,6 +326,7 @@ function swapDetail(p) {
 }
 function closeDetail({ push = true } = {}) {
   if (!openHandle) return;
+  window.StickyBuy?.detach();
   const back = $(`.banner[data-handle="${openHandle}"], .pcard[data-handle="${openHandle}"]`);
   openHandle = null;
   gsap.to(detail, {
