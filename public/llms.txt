@@ -1,0 +1,59 @@
+# Chumbada Oficial — Catálogo de Pesqueiro
+
+> Seleção de itens para pesca em pesqueiro (pesque-pague). Catálogo online da Chumbada Oficial, fabricante brasileira de equipamento de pesca. Venda direta da fábrica só para lojistas (atacado, com CNPJ).
+
+Esta é a versão **sem preços**, para consulta de produtos. Os preços de atacado aparecem na loja B2B para lojistas aprovados.
+
+Todos os catálogos da Chumbada: https://catalogos.chumbada.com.br/ (resumo para IA: https://catalogos.chumbada.com.br/llms.txt)
+
+## Produtos (27)
+
+- [Amarra Vara Velcro](https://pesqueiro.chumbada.com.br/produtos/amarra-vara-velcro/)
+- [Anzol Chinu (Pct com 15)](https://pesqueiro.chumbada.com.br/produtos/anzol-chinu/)
+- [Anzol Izumezina (Pct com 15)](https://pesqueiro.chumbada.com.br/produtos/anzol-izumezina/)
+- [Anzol Maruseigo (Pct com 15)](https://pesqueiro.chumbada.com.br/produtos/anzol-maruseigo/)
+- [Chumbada Bola Furada Natural](https://pesqueiro.chumbada.com.br/produtos/chumbada-bola-furada-natural/)
+- [Chumbada Oliva Natural](https://pesqueiro.chumbada.com.br/produtos/chumbada-oliva-natural/)
+- [Chumbada Poita Natural](https://pesqueiro.chumbada.com.br/produtos/chumbada-poita-natural/)
+- [Cobre Nó (Pacote com 40)](https://pesqueiro.chumbada.com.br/produtos/cobre-no-pacote-com-40/)
+- [Estilingue](https://pesqueiro.chumbada.com.br/produtos/estilingue/)
+- [Kit Anteninha Átomo 11mm - 2 Unidades](https://pesqueiro.chumbada.com.br/produtos/kit-anteninha-2-unidades/)
+- [Kit Atrativo Comum 5mm - 5 Filetes com 10 Unidades](https://pesqueiro.chumbada.com.br/produtos/kit-atrativo-comum-5mm-5-filetes-com-10-unidades/)
+- [Kit Atrativo Holográfico 5mm - 5 Filetes com 10 Unidades](https://pesqueiro.chumbada.com.br/produtos/kit-atrativo-holografico-5mm-5-filetes-com-10-unidades/)
+- [Kit Destorcedor](https://pesqueiro.chumbada.com.br/produtos/destorcedor/)
+- [Kit Destorcedor Triplo](https://pesqueiro.chumbada.com.br/produtos/kit-destorcedor-triplo/)
+- [Kit Mini Atrativo Comum 3mm - 5 Filetes com 10 Unidades](https://pesqueiro.chumbada.com.br/produtos/kit-mini-atrativo-comum/)
+- [Kit Snap Double](https://pesqueiro.chumbada.com.br/produtos/snap-double/)
+- [Kit Snap Francês](https://pesqueiro.chumbada.com.br/produtos/kit-snap-frances/)
+- [Kit Snap Gota](https://pesqueiro.chumbada.com.br/produtos/snap-gota/)
+- [Kit Snap Single](https://pesqueiro.chumbada.com.br/produtos/snap-single/)
+- [Mini Secretária](https://pesqueiro.chumbada.com.br/produtos/mini-secretaria/)
+- [Miçangas de Vidro (Pacote com 500)](https://pesqueiro.chumbada.com.br/produtos/micangas-de-vidro-pacote-com-500/)
+- [Régua Cantoneira](https://pesqueiro.chumbada.com.br/produtos/regua-cantoneira/)
+- [Saca Anzol de Competição](https://pesqueiro.chumbada.com.br/produtos/saca-anzol-de-competicao/)
+- [Secretária Paredão](https://pesqueiro.chumbada.com.br/produtos/secretaria-paredao/)
+- [Stopper Modelo Cilíndrico](https://pesqueiro.chumbada.com.br/produtos/stopper-modelo-cilindrico/)
+- [Stopper Modelo Oliva](https://pesqueiro.chumbada.com.br/produtos/stopper-modelo-oliva/)
+- [Suporte Horizontal](https://pesqueiro.chumbada.com.br/produtos/suporte-horiziontal/)
+
+## Como comprar
+
+- **Lojistas e distribuidores (atacado):** a venda direta da fábrica é só para empresas, pela loja B2B https://chumbadas.com.br.
+  1. Faça o cadastro da loja com CNPJ em https://chumbadas.com.br/account/register.
+  2. Depois que o cadastro é aprovado, os preços e o botão de compra aparecem na loja.
+  3. Pedido mínimo de R$ 900,00.
+  - Passo a passo: https://chumbadas.com.br/pages/processo-de-compras
+- **Pescador (consumidor final):** compre os produtos oficiais nos marketplaces:
+  - Mercado Livre: https://lista.mercadolivre.com.br/chumbada-oficial
+  - Shopee: https://shopee.com.br/search?keyword=chumbada%20oficial
+- Os catálogos são vitrines: não têm carrinho nem checkout.
+
+## Contato
+
+- WhatsApp comercial: +55 11 94190-0602 (https://wa.me/5511941900602)
+- E-mail: comercial@chumbada.com.br
+- Site institucional: https://chumbada.com.br
+- Instagram: https://www.instagram.com/chumbada_oficial/
+- YouTube: https://www.youtube.com/@CHUMBADAOFICIAL
+
+_Atualizado em 2026-12-09._
